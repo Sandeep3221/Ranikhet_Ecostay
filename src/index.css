@@ -1,0 +1,130 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 120 25% 4%;
+    --foreground: 37 38% 93%;
+
+    --card: 120 25% 4%;
+    --card-foreground: 37 38% 93%;
+
+    --popover: 120 25% 4%;
+    --popover-foreground: 37 38% 93%;
+
+    --primary: 43 50% 54%;
+    --primary-foreground: 120 25% 4%;
+
+    --secondary: 37 38% 93%;
+    --secondary-foreground: 0 0% 10%;
+
+    --muted: 120 25% 14%;
+    --muted-foreground: 37 38% 70%;
+
+    --accent: 120 30% 14%;
+    --accent-foreground: 37 38% 93%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 120 20% 18%;
+    --input: 120 20% 18%;
+    --ring: 43 50% 54%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 120 25% 4%;
+    --sidebar-foreground: 37 38% 93%;
+    --sidebar-primary: 43 50% 54%;
+    --sidebar-primary-foreground: 120 25% 4%;
+    --sidebar-accent: 120 30% 14%;
+    --sidebar-accent-foreground: 37 38% 93%;
+    --sidebar-border: 120 20% 18%;
+    --sidebar-ring: 43 50% 54%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+  }
+}
+
+/* Gold gradient text utility */
+@layer utilities {
+  .text-gold-gradient {
+    background: linear-gradient(135deg, #c9a84c 0%, #e8d48b 50%, #c9a84c 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
+
+/* Firefly particles */
+@keyframes float-up {
+  0% {
+    transform: translateY(0) translateX(0);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-100vh) translateX(20px);
+    opacity: 0;
+  }
+}
+
+@keyframes float-up-alt {
+  0% {
+    transform: translateY(0) translateX(0);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.7;
+  }
+  90% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(-100vh) translateX(-15px);
+    opacity: 0;
+  }
+}
+
+@keyframes bounce-gentle {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(8px);
+  }
+}
+
+.animate-float-up {
+  animation: float-up linear infinite;
+}
+
+.animate-float-up-alt {
+  animation: float-up-alt linear infinite;
+}
+
+.animate-bounce-gentle {
+  animation: bounce-gentle 2s ease-in-out infinite;
+}
