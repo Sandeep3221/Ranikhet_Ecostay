@@ -44,10 +44,10 @@ const Footer = () => (
       </a>
 
       <p className="text-resort-cream/40 font-body text-sm mb-2">
-        📞 9740926877 / 8768650009
+        📞 9740926877 / 7894561230
       </p>
       <p className="text-resort-cream/40 font-body text-xs mb-8">
-        H.L. Dixit Road, Kalimpong, West Bengal 734301
+        H.L. Dixit Road, Gokuley Kalimpong, West Bengal 734301
       </p>
 
       <div className="w-full h-px bg-resort-gold/20 mb-8" />
